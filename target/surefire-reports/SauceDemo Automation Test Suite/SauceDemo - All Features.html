@@ -1,0 +1,276 @@
+<html>
+<head>
+<title>TestNG:  SauceDemo - All Features</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>SauceDemo - All Features</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>31/2/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jun 15 13:10:19 ICT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>99 seconds (99101 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Menghapus produk dari keranjang mengurangi badge keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td><div><pre>java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1149650230", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1149650230'><pre>java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+</pre></div></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Menambahkan beberapa produk ke keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td><div><pre>java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka &quot;3&quot;(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+... Removed 5 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace825791803", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace825791803'><pre>java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka &quot;3&quot;(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+</pre></div></td>
+<td>6</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verifikasi produk yang ditambahkan muncul di halaman cart", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan username dan password kosong", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Menambahkan beberapa produk dan verifikasi di halaman cart", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan injeksi XSS pada username", "Login ke SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan password yang salah", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Keranjang kosong saat baru login", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>4</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verifikasi harga produk di keranjang sama dengan harga di inventory", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan injeksi SQL pada username", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Halaman inventory tidak dapat diakses tanpa login", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>3</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan akun yang dikunci", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login berhasil dengan akun problem_user", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Sort harga produk dari Termahal ke Termurah (High to Low)", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan username mengandung spasi di depan dan belakang", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Sort produk berdasarkan nama dari A ke Z", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Tidak dapat menambahkan produk ke keranjang tanpa login", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>4</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Sort harga produk dari Termurah ke Termahal (Low to High)", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan username yang salah", "Login ke SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Menambahkan produk berdasarkan nama ke keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verifikasi semua produk masih tampil setelah sort Low to High", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verifikasi semua produk masih tampil setelah sort High to Low", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan username kosong", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Sort produk berdasarkan nama dari Z ke A", "Sort Harga Produk di SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Menambahkan satu produk ke keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>9</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Tidak dapat mengakses halaman cart secara langsung tanpa login", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>3</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan password kosong", "Login ke SauceDemo"</td>
+<td></td>
+<td>2</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login berhasil dengan kredensial valid", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Badge keranjang kembali nol setelah semua produk dihapus dari keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"</td>
+<td></td>
+<td>6</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login gagal dengan username mengandung karakter spesial", "Login ke SauceDemo"</td>
+<td></td>
+<td>1</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+<tr>
+<td title='com.rachmanperayoga.cucumber.runner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: com.rachmanperayoga.cucumber.runner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login berhasil dengan akun performance_glitch_user", "Login ke SauceDemo"</td>
+<td></td>
+<td>6</td>
+<td>com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0</td></tr>
+</table><p>
+</body>
+</html>

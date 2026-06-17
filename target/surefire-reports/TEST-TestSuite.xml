@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="99.625" tests="33" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\rachm\.cache\selenium\chromedriver\win64\149.0.7827.115\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga\target\test-classes;C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga\target\classes;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-java\4.18.1\selenium-java-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-api\4.18.1\selenium-api-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.18.1\selenium-chrome-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.18.1\selenium-chromium-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-json\4.18.1\selenium-json-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.18.1\selenium-manager-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.18.1\selenium-devtools-v120-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v121\4.18.1\selenium-devtools-v121-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v122\4.18.1\selenium-devtools-v122-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.18.1\selenium-devtools-v85-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.18.1\selenium-edge-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.18.1\selenium-firefox-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-http\4.18.1\selenium-http-4.18.1.jar;C:\Users\rachm\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.18.1\selenium-ie-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.18.1\selenium-remote-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\rachm\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\rachm\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\rachm\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\rachm\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\rachm\.m2\repository\com\google\errorprone\error_prone_annotations\2.23.0\error_prone_annotations-2.23.0.jar;C:\Users\rachm\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.23.1-alpha\opentelemetry-semconv-1.23.1-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-api\1.35.0\opentelemetry-api-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-context\1.35.0\opentelemetry-context-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.35.0\opentelemetry-exporter-logging-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.35.0\opentelemetry-sdk-common-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.35.0\opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.35.0\opentelemetry-sdk-extension-autoconfigure-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.35.0-alpha\opentelemetry-api-events-1.35.0-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.35.0\opentelemetry-sdk-trace-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.35.0-alpha\opentelemetry-extension-incubator-1.35.0-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.35.0\opentelemetry-sdk-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.35.0\opentelemetry-sdk-metrics-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.35.0\opentelemetry-sdk-logs-1.35.0.jar;C:\Users\rachm\.m2\repository\net\bytebuddy\byte-buddy\1.14.12\byte-buddy-1.14.12.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-os\4.18.1\selenium-os-4.18.1.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.18.1\selenium-safari-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-support\4.18.1\selenium-support-4.18.1.jar;C:\Users\rachm\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\rachm\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\rachm\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\rachm\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\rachm\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\rachm\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\rachm\.m2\repository\com\relevantcodes\extentreports\2.40.2\extentreports-2.40.2.jar;C:\Users\rachm\.m2\repository\org\jsoup\jsoup\1.8.3\jsoup-1.8.3.jar;C:\Users\rachm\.m2\repository\org\xerial\sqlite-jdbc\3.8.11.1\sqlite-jdbc-3.8.11.1.jar;C:\Users\rachm\.m2\repository\org\freemarker\freemarker\2.3.23\freemarker-2.3.23.jar;C:\Users\rachm\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\rachm\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\rachm\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\rachm\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\rachm\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\rachm\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Bangkok"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\rachm\AppData\Local\Temp\surefire1302215193476510024\surefirebooter-20260615131018290_3.jar C:\Users\rachm\AppData\Local\Temp\surefire1302215193476510024 2026-06-15T13-10-18_119-jvmRun1 surefire-20260615131018290_1tmp surefire_0-20260615131018290_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga\target\test-classes;C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga\target\classes;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-java\4.18.1\selenium-java-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-api\4.18.1\selenium-api-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.18.1\selenium-chrome-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.18.1\selenium-chromium-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-json\4.18.1\selenium-json-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.18.1\selenium-manager-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.18.1\selenium-devtools-v120-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v121\4.18.1\selenium-devtools-v121-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v122\4.18.1\selenium-devtools-v122-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.18.1\selenium-devtools-v85-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.18.1\selenium-edge-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.18.1\selenium-firefox-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-http\4.18.1\selenium-http-4.18.1.jar;C:\Users\rachm\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.18.1\selenium-ie-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.18.1\selenium-remote-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\rachm\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\rachm\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\rachm\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\rachm\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\rachm\.m2\repository\com\google\errorprone\error_prone_annotations\2.23.0\error_prone_annotations-2.23.0.jar;C:\Users\rachm\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.23.1-alpha\opentelemetry-semconv-1.23.1-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-api\1.35.0\opentelemetry-api-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-context\1.35.0\opentelemetry-context-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.35.0\opentelemetry-exporter-logging-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.35.0\opentelemetry-sdk-common-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.35.0\opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.35.0\opentelemetry-sdk-extension-autoconfigure-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.35.0-alpha\opentelemetry-api-events-1.35.0-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.35.0\opentelemetry-sdk-trace-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.35.0-alpha\opentelemetry-extension-incubator-1.35.0-alpha.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.35.0\opentelemetry-sdk-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.35.0\opentelemetry-sdk-metrics-1.35.0.jar;C:\Users\rachm\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.35.0\opentelemetry-sdk-logs-1.35.0.jar;C:\Users\rachm\.m2\repository\net\bytebuddy\byte-buddy\1.14.12\byte-buddy-1.14.12.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-os\4.18.1\selenium-os-4.18.1.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.18.1\selenium-safari-driver-4.18.1.jar;C:\Users\rachm\.m2\repository\org\seleniumhq\selenium\selenium-support\4.18.1\selenium-support-4.18.1.jar;C:\Users\rachm\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\rachm\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\rachm\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\rachm\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-java\7.14.0\cucumber-java-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-core\7.14.0\cucumber-core-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-gherkin\7.14.0\cucumber-gherkin-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.14.0\cucumber-gherkin-messages-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\tag-expressions\5.0.6\tag-expressions-5.0.6.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\rachm\.m2\repository\io\cucumber\datatable\7.14.0\datatable-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-plugin\7.14.0\cucumber-plugin-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\docstring\7.14.0\docstring-7.14.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\rachm\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\rachm\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\rachm\.m2\repository\io\cucumber\cucumber-testng\7.14.0\cucumber-testng-7.14.0.jar;C:\Users\rachm\.m2\repository\com\relevantcodes\extentreports\2.40.2\extentreports-2.40.2.jar;C:\Users\rachm\.m2\repository\org\jsoup\jsoup\1.8.3\jsoup-1.8.3.jar;C:\Users\rachm\.m2\repository\org\xerial\sqlite-jdbc\3.8.11.1\sqlite-jdbc-3.8.11.1.jar;C:\Users\rachm\.m2\repository\org\freemarker\freemarker\2.3.23\freemarker-2.3.23.jar;C:\Users\rachm\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\rachm\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\rachm\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\rachm\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\rachm\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\rachm\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\rachm\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\rachm\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\rachm\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\rachm\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\rachm\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\rachm"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\rachm\AppData\Local\Temp\surefire1302215193476510024\surefirebooter-20260615131018290_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="rachm"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\rachm\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\rachm\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Users\rachm\Projects\automation\sqa\cucumber-rachmanperayoga"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Intel\Shared Files\cpp\bin\Intel64;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\ProgramData\chocolatey\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\rachm\AppData\Local\Microsoft\WindowsApps;C:\Users\rachm\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\rachm\AppData\Local\GitHubDesktop\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.1\bin;C:\Users\rachm\AppData\Local\Programs\Antigravity\bin;D:\Antigravity IDE\bin;C:\Program Files\apache-maven-3.9.16\bin;C:\Users\rachm\AppData\Roaming\npm;C:\Program Files\PostgreSQL\18\bin;C:\Users\rachm\AppData\Local\Android\Sdk\platform-tools;C:\Users\rachm\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\rachm\AppData\Local\Android\Sdk\emulator;C:\Users\rachm\AppData\Local\Android\Sdk\cmdline-tools\latest\bin;C:\Users\rachm\AppData\Roaming\npm;c:\Users\rachm\.antigravity-ide\extensions\vscjava.vscode-java-debug-0.59.0-universal\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Menambahkan satu produk ke keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](1)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="9.556">
+    <system-out><![CDATA[...
+... TestNG 7.10.2 by Cédric Beust (cedric@beust.com)
+...
+
+
+@positive @cart
+Scenario: Menambahkan satu produk ke keranjang                                  # src/test/resources/features/add_to_cart.feature:20
+============================================================
+▶  Starting Scenario: Menambahkan satu produk ke keranjang
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk pertama ke keranjang                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukPertamaKeKeranjang()
+  Then badge keranjang seharusnya menampilkan angka "1"                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(java.lang.String)
+  And jumlah item di keranjang seharusnya "1"                                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahItemDiKeranjangSeharusnya(java.lang.String)
+✓  Scenario PASSED: Menambahkan satu produk ke keranjang
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Jun 15, 2026 1:10:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Menambahkan beberapa produk ke keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](2)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="6.44">
+    <failure message="Cart badge should show 3 but shows 1 expected [3] but found [1]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka "3"(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+]]></failure>
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Menambahkan beberapa produk ke keranjang                              # src/test/resources/features/add_to_cart.feature:26
+============================================================
+▶  Starting Scenario: Menambahkan beberapa produk ke keranjang
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+Warning: no more add-to-cart buttons available after 2 adds.
+  When saya menambahkan "3" produk pertama ke keranjang                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanNProdukPertamaKeKeranjang(java.lang.String)
+  Then badge keranjang seharusnya menampilkan angka "3"                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(java.lang.String)
+      java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka "3"(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+
+  And jumlah item di keranjang seharusnya "3"                                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahItemDiKeranjangSeharusnya(java.lang.String)
+✗  Scenario FAILED: Menambahkan beberapa produk ke keranjang
+
+    Embedding Screenshot on Failure - Menambahkan beberapa produk ke keranjang [image/png 56587 bytes]
+
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Menambahkan produk berdasarkan nama ke keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](3)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.425">
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Menambahkan produk berdasarkan nama ke keranjang                      # src/test/resources/features/add_to_cart.feature:32
+============================================================
+▶  Starting Scenario: Menambahkan produk berdasarkan nama ke keranjang
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk "Sauce Labs Backpack" ke keranjang               # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukKeKeranjang(java.lang.String)
+  Then badge keranjang seharusnya menampilkan angka "1"                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(java.lang.String)
+✓  Scenario PASSED: Menambahkan produk berdasarkan nama ke keranjang
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verifikasi produk yang ditambahkan muncul di halaman cart&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](4)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.093">
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Verifikasi produk yang ditambahkan muncul di halaman cart             # src/test/resources/features/add_to_cart.feature:37
+============================================================
+▶  Starting Scenario: Verifikasi produk yang ditambahkan muncul di halaman cart
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk "Sauce Labs Bike Light" ke keranjang             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukKeKeranjang(java.lang.String)
+  And saya membuka halaman keranjang belanja                                    # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMembukahalamanKeranjangBelanja()
+  Then produk "Sauce Labs Bike Light" seharusnya ada di keranjang               # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaAdaDiKeranjang(java.lang.String)
+  And halaman keranjang seharusnya menampilkan "Your Cart"                      # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.halamanKeranjangSeharusnyaMenampilkan(java.lang.String)
+✓  Scenario PASSED: Verifikasi produk yang ditambahkan muncul di halaman cart
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Menambahkan beberapa produk dan verifikasi di halaman cart&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](5)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.974">
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Menambahkan beberapa produk dan verifikasi di halaman cart            # src/test/resources/features/add_to_cart.feature:44
+============================================================
+▶  Starting Scenario: Menambahkan beberapa produk dan verifikasi di halaman cart
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan "2" produk pertama ke keranjang                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanNProdukPertamaKeKeranjang(java.lang.String)
+  And saya membuka halaman keranjang belanja                                    # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMembukahalamanKeranjangBelanja()
+  Then jumlah produk di halaman cart seharusnya "2"                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahProdukDiHalamanCartSeharusnya(java.lang.String)
+✓  Scenario PASSED: Menambahkan beberapa produk dan verifikasi di halaman cart
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:40 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:40 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verifikasi harga produk di keranjang sama dengan harga di inventory&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](6)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.187">
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Verifikasi harga produk di keranjang sama dengan harga di inventory   # src/test/resources/features/add_to_cart.feature:50
+============================================================
+▶  Starting Scenario: Verifikasi harga produk di keranjang sama dengan harga di inventory
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk pertama ke keranjang                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukPertamaKeKeranjang()
+  And saya membuka halaman keranjang belanja                                    # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMembukahalamanKeranjangBelanja()
+  Then harga produk di keranjang seharusnya tidak nol                           # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.hargaProdukDiKeranjangSeharusnyaTidakNol()
+✓  Scenario PASSED: Verifikasi harga produk di keranjang sama dengan harga di inventory
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:42 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:42 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Keranjang kosong saat baru login&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](7)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="4.332">
+    <system-out><![CDATA[
+@negative @cart
+Scenario: Keranjang kosong saat baru login                                      # src/test/resources/features/add_to_cart.feature:58
+============================================================
+▶  Starting Scenario: Keranjang kosong saat baru login
+   Tags: [@negative, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  Then badge keranjang seharusnya tidak tampil                                  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil()
+  And keranjang belanja seharusnya kosong                                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.keranjangBelanjaSeharusnyaKosong()
+✓  Scenario PASSED: Keranjang kosong saat baru login
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:45 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Tidak dapat menambahkan produk ke keranjang tanpa login&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](8)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="4.213">
+    <system-out><![CDATA[
+@negative @cart
+Scenario: Tidak dapat menambahkan produk ke keranjang tanpa login               # src/test/resources/features/add_to_cart.feature:63
+============================================================
+▶  Starting Scenario: Tidak dapat menambahkan produk ke keranjang tanpa login
+   Tags: [@negative, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  Given saya belum login                                                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBelumLogin()
+  When saya mencoba membuka halaman inventory secara langsung                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMencobaMembukahalamanInventorySecaraLangsung()
+  Then saya seharusnya diarahkan kembali ke halaman login                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSeharusnyaDiarahkanKembaliKeHalamanLogin()
+✓  Scenario PASSED: Tidak dapat menambahkan produk ke keranjang tanpa login
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:10:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](9)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.143">
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang # src/test/resources/features/add_to_cart.feature:69
+============================================================
+▶  Starting Scenario: Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk "Sauce Labs Backpack" ke keranjang               # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukKeKeranjang(java.lang.String)
+  Then tombol produk "Sauce Labs Backpack" seharusnya berubah menjadi "Remove"  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.tombolProdukSeharusnyaBerubahMenjadi(java.lang.String,java.lang.String)
+✓  Scenario PASSED: Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:53 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:53 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Menghapus produk dari keranjang mengurangi badge keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](10)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.377">
+    <failure message="Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+]]></failure>
+    <system-out><![CDATA[
+@positive @cart
+Scenario: Menghapus produk dari keranjang mengurangi badge keranjang            # src/test/resources/features/add_to_cart.feature:74
+============================================================
+▶  Starting Scenario: Menghapus produk dari keranjang mengurangi badge keranjang
+   Tags: [@positive, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan produk pertama ke keranjang                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanProdukPertamaKeKeranjang()
+  Then badge keranjang seharusnya menampilkan angka "1"                         # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(java.lang.String)
+  When saya menghapus produk pertama dari keranjang                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenghapusProdukPertamaDariKeranjang()
+  Then badge keranjang seharusnya tidak tampil                                  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil()
+      java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+
+✗  Scenario FAILED: Menghapus produk dari keranjang mengurangi badge keranjang
+
+    Embedding Screenshot on Failure - Menghapus produk dari keranjang mengurangi badge keranjang [image/png 346491 bytes]
+
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Badge keranjang kembali nol setelah semua produk dihapus dari keranjang&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](11)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="6.76">
+    <system-out><![CDATA[
+@negative @cart
+Scenario: Badge keranjang kembali nol setelah semua produk dihapus dari keranjang # src/test/resources/features/add_to_cart.feature:81
+============================================================
+▶  Starting Scenario: Badge keranjang kembali nol setelah semua produk dihapus dari keranjang
+   Tags: [@negative, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce"   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                            # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya menambahkan "2" produk pertama ke keranjang                           # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenambahkanNProdukPertamaKeKeranjang(java.lang.String)
+  Then badge keranjang seharusnya menampilkan angka "2"                           # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(java.lang.String)
+  When saya membuka halaman keranjang belanja                                     # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMembukahalamanKeranjangBelanja()
+  And saya menghapus semua produk dari keranjang                                  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMenghapusSemuaProdukDariKeranjang()
+  Then badge keranjang seharusnya tidak tampil                                    # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil()
+✓  Scenario PASSED: Badge keranjang kembali nol setelah semua produk dihapus dari keranjang
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:10:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:10:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Tidak dapat mengakses halaman cart secara langsung tanpa login&quot;, &quot;Tambah Produk ke Keranjang Belanja di SauceDemo&quot;](12)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="3.674">
+    <system-out><![CDATA[
+@negative @cart
+Scenario: Tidak dapat mengakses halaman cart secara langsung tanpa login        # src/test/resources/features/add_to_cart.feature:89
+============================================================
+▶  Starting Scenario: Tidak dapat mengakses halaman cart secara langsung tanpa login
+   Tags: [@negative, @cart]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  Given saya belum login                                                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBelumLogin()
+  When saya mencoba membuka halaman cart secara langsung                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMencobaMembukahalamanCartSecaraLangsung()
+  Then saya seharusnya diarahkan kembali ke halaman login                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSeharusnyaDiarahkanKembaliKeHalamanLogin()
+✓  Scenario PASSED: Tidak dapat mengakses halaman cart secara langsung tanpa login
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:04 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:11:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login berhasil dengan kredensial valid&quot;, &quot;Login ke SauceDemo&quot;](13)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.964">
+    <system-out><![CDATA[
+@positive @login
+Scenario: Login berhasil dengan kredensial valid      # src/test/resources/features/login.feature:19
+============================================================
+▶  Starting Scenario: Login berhasil dengan kredensial valid
+   Tags: [@positive, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo          # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "standard_user"       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"         # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then saya seharusnya diarahkan ke halaman inventory # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaSeharusnyaDiarahkanKeHalamanInventory()
+  And judul halaman seharusnya "Products"             # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.judulHalamanSeharusnya(java.lang.String)
+✓  Scenario PASSED: Login berhasil dengan kredensial valid
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login berhasil dengan akun problem_user&quot;, &quot;Login ke SauceDemo&quot;](14)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.942">
+    <system-out><![CDATA[
+@positive @login
+Scenario: Login berhasil dengan akun problem_user     # src/test/resources/features/login.feature:27
+============================================================
+▶  Starting Scenario: Login berhasil dengan akun problem_user
+   Tags: [@positive, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo          # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "problem_user"        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"         # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then saya seharusnya diarahkan ke halaman inventory # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaSeharusnyaDiarahkanKeHalamanInventory()
+✓  Scenario PASSED: Login berhasil dengan akun problem_user
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:10 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login berhasil dengan akun performance_glitch_user&quot;, &quot;Login ke SauceDemo&quot;](15)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="6.932">
+    <system-out><![CDATA[
+@positive @login
+Scenario: Login berhasil dengan akun performance_glitch_user # src/test/resources/features/login.feature:34
+============================================================
+▶  Starting Scenario: Login berhasil dengan akun performance_glitch_user
+   Tags: [@positive, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                 # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "performance_glitch_user"    # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then saya seharusnya diarahkan ke halaman inventory        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaSeharusnyaDiarahkanKeHalamanInventory()
+✓  Scenario PASSED: Login berhasil dengan akun performance_glitch_user
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan username yang salah&quot;, &quot;Login ke SauceDemo&quot;](16)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.061">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan username yang salah                                                                    # src/test/resources/features/login.feature:43
+============================================================
+▶  Starting Scenario: Login gagal dengan username yang salah
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "wrong_user"                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan username yang salah
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan password yang salah&quot;, &quot;Login ke SauceDemo&quot;](17)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.809">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan password yang salah                                                                    # src/test/resources/features/login.feature:51
+============================================================
+▶  Starting Scenario: Login gagal dengan password yang salah
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "standard_user"                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "wrong_password"                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan password yang salah
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:21 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:21 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan username dan password kosong&quot;, &quot;Login ke SauceDemo&quot;](18)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.983">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan username dan password kosong                    # src/test/resources/features/login.feature:59
+============================================================
+▶  Starting Scenario: Login gagal dengan username dan password kosong
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                 # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username ""                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password ""                                            # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                    # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username is required" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan username dan password kosong
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan username kosong&quot;, &quot;Login ke SauceDemo&quot;](19)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.798">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan username kosong                                 # src/test/resources/features/login.feature:67
+============================================================
+▶  Starting Scenario: Login gagal dengan username kosong
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                 # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username ""                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                    # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username is required" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan username kosong
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:25 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:25 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan password kosong&quot;, &quot;Login ke SauceDemo&quot;](20)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.245">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan password kosong                                 # src/test/resources/features/login.feature:75
+============================================================
+▶  Starting Scenario: Login gagal dengan password kosong
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                 # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "standard_user"                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password ""                                            # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                    # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Password is required" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan password kosong
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan akun yang dikunci&quot;, &quot;Login ke SauceDemo&quot;](21)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.726">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan akun yang dikunci                                               # src/test/resources/features/login.feature:83
+============================================================
+▶  Starting Scenario: Login gagal dengan akun yang dikunci
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                 # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "locked_out_user"                                            # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                              # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                    # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Sorry, this user has been locked out" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan akun yang dikunci
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:29 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:29 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan injeksi SQL pada username&quot;, &quot;Login ke SauceDemo&quot;](22)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.81">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan injeksi SQL pada username                                                              # src/test/resources/features/login.feature:91
+============================================================
+▶  Starting Scenario: Login gagal dengan injeksi SQL pada username
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "' OR '1'='1"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan injeksi SQL pada username
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan injeksi XSS pada username&quot;, &quot;Login ke SauceDemo&quot;](23)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.764">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan injeksi XSS pada username                                                              # src/test/resources/features/login.feature:99
+============================================================
+▶  Starting Scenario: Login gagal dengan injeksi XSS pada username
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "<script>alert('xss')</script>"                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan injeksi XSS pada username
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan username mengandung karakter spesial&quot;, &quot;Login ke SauceDemo&quot;](24)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.78">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan username mengandung karakter spesial                                                   # src/test/resources/features/login.feature:107
+============================================================
+▶  Starting Scenario: Login gagal dengan username mengandung karakter spesial
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username "user@!#$%^"                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan username mengandung karakter spesial
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login gagal dengan username mengandung spasi di depan dan belakang&quot;, &quot;Login ke SauceDemo&quot;](25)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="1.798">
+    <system-out><![CDATA[
+@negative @login
+Scenario: Login gagal dengan username mengandung spasi di depan dan belakang                                        # src/test/resources/features/login.feature:115
+============================================================
+▶  Starting Scenario: Login gagal dengan username mengandung spasi di depan dan belakang
+   Tags: [@negative, @login]
+============================================================
+  Given saya membuka halaman login SauceDemo                                                                        # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMembukahalamanloginSaucedemo()
+  When saya memasukkan username " standard_user "                                                                   # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanUsername(java.lang.String)
+  And saya memasukkan password "secret_sauce"                                                                       # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMemasukkanPassword(java.lang.String)
+  And saya menekan tombol Login                                                                                     # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.sayaMenekanTombolLogin()
+  Then pesan error seharusnya ditampilkan                                                                           # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaDitampilkan()
+  And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service" # com.rachmanperayoga.cucumber.stepdefinitions.LoginSteps.pesanErrorSeharusnyaMengandung(java.lang.String)
+✓  Scenario PASSED: Login gagal dengan username mengandung spasi di depan dan belakang
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort harga produk dari Termurah ke Termahal (Low to High)&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](26)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.296">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Sort harga produk dari Termurah ke Termahal (Low to High)             # src/test/resources/features/sort_product.feature:20
+============================================================
+▶  Starting Scenario: Sort harga produk dari Termurah ke Termahal (Low to High)
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Price (low to high)"                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan harga dari termurah ke termahal  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanDariTermurahKeTermahal()
+  And harga produk pertama seharusnya merupakan harga terendah di halaman       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.hargaProdukPertamaSeharusnyaHargaTerendah()
+✓  Scenario PASSED: Sort harga produk dari Termurah ke Termahal (Low to High)
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort harga produk dari Termahal ke Termurah (High to Low)&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](27)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.385">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Sort harga produk dari Termahal ke Termurah (High to Low)             # src/test/resources/features/sort_product.feature:26
+============================================================
+▶  Starting Scenario: Sort harga produk dari Termahal ke Termurah (High to Low)
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Price (high to low)"                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan harga dari termahal ke termurah  # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanDariTermahalKeTermurah()
+  And harga produk pertama seharusnya merupakan harga tertinggi di halaman      # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.hargaProdukPertamaSeharusnyaHargaTertinggi()
+✓  Scenario PASSED: Sort harga produk dari Termahal ke Termurah (High to Low)
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verifikasi semua produk masih tampil setelah sort Low to High&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](28)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.242">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Verifikasi semua produk masih tampil setelah sort Low to High         # src/test/resources/features/sort_product.feature:32
+============================================================
+▶  Starting Scenario: Verifikasi semua produk masih tampil setelah sort Low to High
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Price (low to high)"                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then jumlah produk yang ditampilkan tidak boleh berubah                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahProdukYangDitampilkanTidakBolehBerubah()
+  And semua harga produk seharusnya terurut dari rendah ke tinggi               # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.semuaHargaProdukSeharusnyaTerurutDariRendahKeTinggi()
+✓  Scenario PASSED: Verifikasi semua produk masih tampil setelah sort Low to High
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verifikasi semua produk masih tampil setelah sort High to Low&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](29)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.099">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Verifikasi semua produk masih tampil setelah sort High to Low         # src/test/resources/features/sort_product.feature:38
+============================================================
+▶  Starting Scenario: Verifikasi semua produk masih tampil setelah sort High to Low
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Price (high to low)"                             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then jumlah produk yang ditampilkan tidak boleh berubah                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahProdukYangDitampilkanTidakBolehBerubah()
+  And semua harga produk seharusnya terurut dari tinggi ke rendah               # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.semuaHargaProdukSeharusnyaTerurutDariTinggiKeRendah()
+✓  Scenario PASSED: Verifikasi semua produk masih tampil setelah sort High to Low
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort produk berdasarkan nama dari A ke Z&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](30)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.014">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Sort produk berdasarkan nama dari A ke Z                              # src/test/resources/features/sort_product.feature:44
+============================================================
+▶  Starting Scenario: Sort produk berdasarkan nama dari A ke Z
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Name (A to Z)"                                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan nama dari A ke Z                 # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanBerdasarkanNamaAKeZ()
+  And jumlah produk yang ditampilkan tidak boleh berubah                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahProdukYangDitampilkanTidakBolehBerubah()
+✓  Scenario PASSED: Sort produk berdasarkan nama dari A ke Z
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort produk berdasarkan nama dari Z ke A&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](31)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.271">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Sort produk berdasarkan nama dari Z ke A                              # src/test/resources/features/sort_product.feature:50
+============================================================
+▶  Starting Scenario: Sort produk berdasarkan nama dari Z ke A
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Name (Z to A)"                                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan nama dari Z ke A                 # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanBerdasarkanNamaZKeA()
+  And jumlah produk yang ditampilkan tidak boleh berubah                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.jumlahProdukYangDitampilkanTidakBolehBerubah()
+✓  Scenario PASSED: Sort produk berdasarkan nama dari Z ke A
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](32)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="2.571">
+    <system-out><![CDATA[
+@positive @sort
+Scenario: Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik # src/test/resources/features/sort_product.feature:56
+============================================================
+▶  Starting Scenario: Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik
+   Tags: [@positive, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce"            # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                                     # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  When saya memilih opsi sort "Price (low to high)"                                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan harga dari termurah ke termahal             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanDariTermurahKeTermahal()
+  When saya memilih opsi sort "Price (high to low)"                                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMemilihOpsiSort(java.lang.String)
+  Then produk seharusnya diurutkan berdasarkan harga dari termahal ke termurah             # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.produkSeharusnyaDiurutkanDariTermahalKeTermurah()
+✓  Scenario PASSED: Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:52 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:52 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Halaman inventory tidak dapat diakses tanpa login&quot;, &quot;Sort Harga Produk di SauceDemo&quot;](33)" classname="com.rachmanperayoga.cucumber.runner.TestRunner" time="3.717">
+    <system-out><![CDATA[
+@negative @sort
+Scenario: Halaman inventory tidak dapat diakses tanpa login                     # src/test/resources/features/sort_product.feature:65
+============================================================
+▶  Starting Scenario: Halaman inventory tidak dapat diakses tanpa login
+   Tags: [@negative, @sort]
+============================================================
+  Given saya sudah login sebagai "standard_user" dengan password "secret_sauce" # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSudahLoginSebagaiDenganPassword(java.lang.String,java.lang.String)
+  And saya berada di halaman inventory                                          # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBeradaDiHalamanInventory()
+  Given saya belum login                                                        # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaBelumLogin()
+  When saya mencoba membuka halaman inventory secara langsung                   # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaMencobaMembukahalamanInventorySecaraLangsung()
+  Then saya seharusnya diarahkan kembali ke halaman login                       # com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.sayaSeharusnyaDiarahkanKembaliKeHalamanLogin()
+✓  Scenario PASSED: Halaman inventory tidak dapat diakses tanpa login
+============================================================
+
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:11:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:55 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:11:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:11:56 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 149.0.7827.103. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

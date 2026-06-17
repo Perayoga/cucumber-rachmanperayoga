@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="98.519" tests="33" skipped="0" failures="2" errors="0">
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Menambahkan satu produk ke keranjang" time="9.481">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk pertama ke keranjang...........................passed
+Then badge keranjang seharusnya menampilkan angka "1".......................passed
+And jumlah item di keranjang seharusnya "1".................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Menambahkan beberapa produk ke keranjang" time="6.434">
+<failure type="java.lang.AssertionError" message="Cart badge should show 3 but shows 1 expected [3] but found [1]">
+<![CDATA[java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka "3"(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+]]>
+</failure>
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan "3" produk pertama ke keranjang.......................passed
+Then badge keranjang seharusnya menampilkan angka "3".......................failed
+And jumlah item di keranjang seharusnya "3".................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Menambahkan produk berdasarkan nama ke keranjang" time="2.421">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk "Sauce Labs Backpack" ke keranjang.............passed
+Then badge keranjang seharusnya menampilkan angka "1".......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Verifikasi produk yang ditambahkan muncul di halaman cart" time="2.087">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk "Sauce Labs Bike Light" ke keranjang...........passed
+And saya membuka halaman keranjang belanja..................................passed
+Then produk "Sauce Labs Bike Light" seharusnya ada di keranjang.............passed
+And halaman keranjang seharusnya menampilkan "Your Cart"....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Menambahkan beberapa produk dan verifikasi di halaman cart" time="1.969">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan "2" produk pertama ke keranjang.......................passed
+And saya membuka halaman keranjang belanja..................................passed
+Then jumlah produk di halaman cart seharusnya "2"...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Verifikasi harga produk di keranjang sama dengan harga di inventory" time="2.179">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk pertama ke keranjang...........................passed
+And saya membuka halaman keranjang belanja..................................passed
+Then harga produk di keranjang seharusnya tidak nol.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Keranjang kosong saat baru login" time="4.32">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+Then badge keranjang seharusnya tidak tampil................................passed
+And keranjang belanja seharusnya kosong.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Tidak dapat menambahkan produk ke keranjang tanpa login" time="4.204">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+Given saya belum login......................................................passed
+When saya mencoba membuka halaman inventory secara langsung.................passed
+Then saya seharusnya diarahkan kembali ke halaman login.....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang" time="2.139">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk "Sauce Labs Backpack" ke keranjang.............passed
+Then tombol produk "Sauce Labs Backpack" seharusnya berubah menjadi "Remove".passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Menghapus produk dari keranjang mengurangi badge keranjang" time="2.371">
+<failure type="java.lang.AssertionError" message="Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]">
+<![CDATA[java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+]]>
+</failure>
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan produk pertama ke keranjang...........................passed
+Then badge keranjang seharusnya menampilkan angka "1".......................passed
+When saya menghapus produk pertama dari keranjang...........................passed
+Then badge keranjang seharusnya tidak tampil................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Badge keranjang kembali nol setelah semua produk dihapus dari keranjang" time="6.755">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya menambahkan "2" produk pertama ke keranjang.......................passed
+Then badge keranjang seharusnya menampilkan angka "2".......................passed
+When saya membuka halaman keranjang belanja.................................passed
+And saya menghapus semua produk dari keranjang..............................passed
+Then badge keranjang seharusnya tidak tampil................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Tambah Produk ke Keranjang Belanja di SauceDemo" name="Tidak dapat mengakses halaman cart secara langsung tanpa login" time="3.669">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+Given saya belum login......................................................passed
+When saya mencoba membuka halaman cart secara langsung......................passed
+Then saya seharusnya diarahkan kembali ke halaman login.....................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login berhasil dengan kredensial valid" time="1.96">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "standard_user"...............................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then saya seharusnya diarahkan ke halaman inventory.........................passed
+And judul halaman seharusnya "Products".....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login berhasil dengan akun problem_user" time="1.939">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "problem_user"................................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then saya seharusnya diarahkan ke halaman inventory.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login berhasil dengan akun performance_glitch_user" time="6.929">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "performance_glitch_user".....................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then saya seharusnya diarahkan ke halaman inventory.........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan username yang salah" time="2.057">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "wrong_user"..................................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan password yang salah" time="1.802">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "standard_user"...............................passed
+And saya memasukkan password "wrong_password"...............................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan username dan password kosong" time="1.98">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username ""............................................passed
+And saya memasukkan password "".............................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username is required"..passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan username kosong" time="1.796">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username ""............................................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username is required"..passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan password kosong" time="2.243">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "standard_user"...............................passed
+And saya memasukkan password "".............................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Password is required"..passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan akun yang dikunci" time="1.722">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "locked_out_user".............................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Sorry, this user has been locked out".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan injeksi SQL pada username" time="1.807">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "' OR '1'='1".................................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan injeksi XSS pada username" time="2.76">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "<script>alert('xss')</script>"...............passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan username mengandung karakter spesial" time="1.776">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username "user@!#$%^"..................................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login ke SauceDemo" name="Login gagal dengan username mengandung spasi di depan dan belakang" time="1.796">
+<system-out><![CDATA[
+Given saya membuka halaman login SauceDemo..................................passed
+When saya memasukkan username " standard_user ".............................passed
+And saya memasukkan password "secret_sauce".................................passed
+And saya menekan tombol Login...............................................passed
+Then pesan error seharusnya ditampilkan.....................................passed
+And pesan error seharusnya mengandung "Epic sadface: Username and password do not match any user in this service".passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Sort harga produk dari Termurah ke Termahal (Low to High)" time="2.293">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Price (low to high)"...........................passed
+Then produk seharusnya diurutkan berdasarkan harga dari termurah ke termahal.passed
+And harga produk pertama seharusnya merupakan harga terendah di halaman.....passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Sort harga produk dari Termahal ke Termurah (High to Low)" time="2.379">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Price (high to low)"...........................passed
+Then produk seharusnya diurutkan berdasarkan harga dari termahal ke termurah.passed
+And harga produk pertama seharusnya merupakan harga tertinggi di halaman....passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Verifikasi semua produk masih tampil setelah sort Low to High" time="2.241">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Price (low to high)"...........................passed
+Then jumlah produk yang ditampilkan tidak boleh berubah.....................passed
+And semua harga produk seharusnya terurut dari rendah ke tinggi.............passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Verifikasi semua produk masih tampil setelah sort High to Low" time="2.096">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Price (high to low)"...........................passed
+Then jumlah produk yang ditampilkan tidak boleh berubah.....................passed
+And semua harga produk seharusnya terurut dari tinggi ke rendah.............passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Sort produk berdasarkan nama dari A ke Z" time="2.011">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Name (A to Z)".................................passed
+Then produk seharusnya diurutkan berdasarkan nama dari A ke Z...............passed
+And jumlah produk yang ditampilkan tidak boleh berubah......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Sort produk berdasarkan nama dari Z ke A" time="2.268">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Name (Z to A)".................................passed
+Then produk seharusnya diurutkan berdasarkan nama dari Z ke A...............passed
+And jumlah produk yang ditampilkan tidak boleh berubah......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik" time="2.566">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+When saya memilih opsi sort "Price (low to high)"...........................passed
+Then produk seharusnya diurutkan berdasarkan harga dari termurah ke termahal.passed
+When saya memilih opsi sort "Price (high to low)"...........................passed
+Then produk seharusnya diurutkan berdasarkan harga dari termahal ke termurah.passed
+]]></system-out>
+</testcase>
+<testcase classname="Sort Harga Produk di SauceDemo" name="Halaman inventory tidak dapat diakses tanpa login" time="3.714">
+<system-out><![CDATA[
+Given saya sudah login sebagai "standard_user" dengan password "secret_sauce".passed
+And saya berada di halaman inventory........................................passed
+Given saya belum login......................................................passed
+When saya mencoba membuka halaman inventory secara langsung.................passed
+Then saya seharusnya diarahkan kembali ke halaman login.....................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,4 @@
+com\rachmanperayoga\cucumber\stepdefinitions\InventorySteps.class
+com\rachmanperayoga\cucumber\runner\TestRunner.class
+com\rachmanperayoga\cucumber\stepdefinitions\LoginSteps.class
+com\rachmanperayoga\cucumber\stepdefinitions\Hooks.class

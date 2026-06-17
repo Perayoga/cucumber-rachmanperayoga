@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 33, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 99.62 s <<< FAILURE! -- in TestSuite
+com.rachmanperayoga.cucumber.runner.TestRunner.runScenario["Menambahkan beberapa produk ke keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"](2) -- Time elapsed: 6.440 s <<< FAILURE!
+java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+	at ✽.badge keranjang seharusnya menampilkan angka "3"(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+
+com.rachmanperayoga.cucumber.runner.TestRunner.runScenario["Menghapus produk dari keranjang mengurangi badge keranjang", "Tambah Produk ke Keranjang Belanja di SauceDemo"](10) -- Time elapsed: 2.377 s <<< FAILURE!
+java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+	at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+

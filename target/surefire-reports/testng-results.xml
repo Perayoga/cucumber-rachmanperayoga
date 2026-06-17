@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="33" passed="31" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-15T13:10:19 ICT" name="SauceDemo Automation Test Suite" finished-at="2026-06-15T13:11:58 ICT" duration-ms="99101">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-15T13:10:19 ICT" name="SauceDemo - All Features" finished-at="2026-06-15T13:11:58 ICT" duration-ms="99101">
+      <class name="com.rachmanperayoga.cucumber.runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:19 ICT" name="setUpClass" finished-at="2026-06-15T13:10:19 ICT" duration-ms="560" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@1e470a51]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:19 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:29 ICT" duration-ms="9554" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Menambahkan satu produk ke keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:29 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:35 ICT" duration-ms="6440" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Menambahkan beberapa produk ke keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Cart badge should show 3 but shows 1 expected [3] but found [1]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Cart badge should show 3 but shows 1 expected [3] but found [1]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaMenampilkanAngka(InventorySteps.java:218)
+at ✽.badge keranjang seharusnya menampilkan angka "3"(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:28)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:35 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:38 ICT" duration-ms="2425" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Menambahkan produk berdasarkan nama ke keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:38 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:40 ICT" duration-ms="2093" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verifikasi produk yang ditambahkan muncul di halaman cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:40 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:42 ICT" duration-ms="1974" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Menambahkan beberapa produk dan verifikasi di halaman cart"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:42 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:44 ICT" duration-ms="2186" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verifikasi harga produk di keranjang sama dengan harga di inventory"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:44 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:48 ICT" duration-ms="4332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Keranjang kosong saat baru login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:48 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:52 ICT" duration-ms="4217" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Tidak dapat menambahkan produk ke keranjang tanpa login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:52 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:55 ICT" duration-ms="2143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Tombol berubah menjadi Remove setelah produk ditambahkan ke keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:55 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:10:57 ICT" duration-ms="2376" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Menghapus produk dari keranjang mengurangi badge keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Cart badge should NOT be displayed when cart is empty. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.rachmanperayoga.cucumber.stepdefinitions.InventorySteps.badgeKeranjangSeharusnyaTidakTampil(InventorySteps.java:235)
+at ✽.badge keranjang seharusnya tidak tampil(file:///C:/Users/rachm/Projects/automation/sqa/cucumber-rachmanperayoga/src/test/resources/features/add_to_cart.feature:78)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:10:57 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:04 ICT" duration-ms="6760" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Badge keranjang kembali nol setelah semua produk dihapus dari keranjang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:04 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:07 ICT" duration-ms="3674" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Tidak dapat mengakses halaman cart secara langsung tanpa login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Tambah Produk ke Keranjang Belanja di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:07 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:09 ICT" duration-ms="1964" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login berhasil dengan kredensial valid"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:09 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:11 ICT" duration-ms="1942" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login berhasil dengan akun problem_user"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:11 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:18 ICT" duration-ms="6932" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login berhasil dengan akun performance_glitch_user"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:18 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:20 ICT" duration-ms="2062" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan username yang salah"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:20 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:22 ICT" duration-ms="1809" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan password yang salah"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:22 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:24 ICT" duration-ms="1984" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan username dan password kosong"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:24 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:26 ICT" duration-ms="1799" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan username kosong"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:26 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:28 ICT" duration-ms="2245" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan password kosong"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:28 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:30 ICT" duration-ms="1725" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan akun yang dikunci"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:30 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:32 ICT" duration-ms="1809" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan injeksi SQL pada username"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:32 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:34 ICT" duration-ms="2763" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan injeksi XSS pada username"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:34 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:36 ICT" duration-ms="1781" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan username mengandung karakter spesial"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:36 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:38 ICT" duration-ms="1799" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login gagal dengan username mengandung spasi di depan dan belakang"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login ke SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:38 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:40 ICT" duration-ms="2296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort harga produk dari Termurah ke Termahal (Low to High)"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:40 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:43 ICT" duration-ms="2385" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort harga produk dari Termahal ke Termurah (High to Low)"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:43 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:45 ICT" duration-ms="2242" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verifikasi semua produk masih tampil setelah sort Low to High"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:45 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:47 ICT" duration-ms="2099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verifikasi semua produk masih tampil setelah sort High to Low"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:47 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:49 ICT" duration-ms="2014" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort produk berdasarkan nama dari A ke Z"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:49 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:51 ICT" duration-ms="2271" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort produk berdasarkan nama dari Z ke A"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:51 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:54 ICT" duration-ms="2572" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verifikasi sort Low to High dan kemudian High to Low menampilkan urutan terbalik"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:54 ICT" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-15T13:11:58 ICT" duration-ms="3717" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Halaman inventory tidak dapat diakses tanpa login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Sort Harga Produk di SauceDemo"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.rachmanperayoga.cucumber.runner.TestRunner@351d00c0]" started-at="2026-06-15T13:11:58 ICT" name="tearDownClass" finished-at="2026-06-15T13:11:58 ICT" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.rachmanperayoga.cucumber.runner.TestRunner -->
+    </test> <!-- SauceDemo - All Features -->
+  </suite> <!-- SauceDemo Automation Test Suite -->
+</testng-results>

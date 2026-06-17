@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SauceDemo Automation Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="SauceDemo - All Features(failed)" verbose="0">
+    <classes>
+      <class name="com.rachmanperayoga.cucumber.runner.TestRunner">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="runScenario" invocation-numbers="1 9"/>
+          <include name="tearDownClass"/>
+        </methods>
+      </class> <!-- com.rachmanperayoga.cucumber.runner.TestRunner -->
+    </classes>
+  </test> <!-- SauceDemo - All Features(failed) -->
+</suite> <!-- Failed suite [SauceDemo Automation Test Suite] -->
